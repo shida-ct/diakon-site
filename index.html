@@ -1,0 +1,46 @@
+<head><!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>マイウェブサイト</title>
+  
+  <style>
+    .my-button {
+      display: inline-block;
+      padding: 10px 20px;
+      background-color: #e6e6fa; /* 緑 */
+      color: rgb(31, 29, 29); /* 文字は白 */
+      text-decoration: none; /* 下線を消す */
+      border-radius: 5px; /* 角を丸く */
+      box-shadow: 0 4px #0056b3; /* 立体的な影 */
+      transition: all 0.1s; /* 動きを滑らかに */
+    }
+/* 17行目の } のすぐ下に追加 */
+
+.icon {
+  vertical-align: middle; /* 文字と高さを合わせる */
+  margin-right: 8px;      /* ロゴと文字の間に少し隙間を作る */
+}
+
+/* その下に 19行目の /* ボタンを押した時の動き */ が続く */
+    /* ボタンを押した時の動き */
+    .my-button:active {
+      transform: translateY(4px); /* 下に沈む */
+      box-shadow: 0 0 #0056b3; /* 影を消す */
+    }
+  </style>
+  </head>
+<body>
+
+  <h1>大根の情報</h1>
+  <p>ボタンを押せば飛べます</p>
+
+  <p><a href="https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%82%B3%E3%83%B3" class="my-button">大根の公式サイト</a></p>
+  <p><a href="https://discord.com/users/dai_kon06" class="my-button"target="_blank">
+    <img src="discord.png.svg"width="20"class="icon">discord</a></p>
+  <p><a href="https://x.com/dadadaikon1905" class="my-button"target="_blank">
+    <img src="X.png.svg"width="20"class="icon">X（旧Twitter）</a></p>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</body>
+</html></head>
